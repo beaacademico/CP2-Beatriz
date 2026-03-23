@@ -23,4 +23,4 @@ Sistema de gerenciamento de músicas e playlists utilizando Java e conceitos de 
 - Gerenciar playlists
 
 ## 🚀 Como executar
-Compile e execute a classe Main.java
+Compile e execute a classe StreamMusica.java
